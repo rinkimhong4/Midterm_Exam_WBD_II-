@@ -1,0 +1,6 @@
+-- create database first after run script db  "group04db: SV50"
+DROP DATABASE IF EXISTS group04db;
+
+CREATE DATABASE group04db;
+
+USE group04db;
